@@ -1,0 +1,258 @@
+% Compilar con pdfLaTeX. Documento autónomo, sin imágenes ni archivos auxiliares.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\IfFileExists{spanish.ldf}{\usepackage[spanish,es-noshorthands]{babel}}{}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=18mm,footskip=10mm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+
+\definecolor{marino}{HTML}{17304A}
+\definecolor{pizarra}{HTML}{32465A}
+\definecolor{grisclaro}{HTML}{F3F6F8}
+\definecolor{azulclaro}{HTML}{ECF3F9}
+\definecolor{enlace}{HTML}{174F7E}
+\hypersetup{
+  pdftitle={AEGINS - Respuesta al Experto 2},
+  pdfauthor={Equipo AEGINS},
+  colorlinks=true,
+  urlcolor=enlace,
+  linkcolor=enlace
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.62em}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\footnotesize\color{pizarra} AEGINS\enspace\textbar\enspace
+  FORGE-UG\enspace\textbar\enspace\thepage}
+
+\newcommand{\folio}[1]{%
+  {\small\bfseries\color{pizarra} #1\par}\vspace{0.3em}}
+\newcommand{\tituloprincipal}[1]{%
+  {\fontsize{28}{31}\selectfont\bfseries #1\par}}
+\newcommand{\titulopagina}[1]{%
+  {\fontsize{22}{25}\selectfont\bfseries #1\par}}
+\newcommand{\apartado}[1]{%
+  \par\smallskip{\large\bfseries #1\par}\nobreak}
+\newcommand{\encabezado}[1]{\textcolor{white}{\textbf{#1}}}
+
+\newenvironment{registro}{%
+  \par\small\noindent\setlength{\tabcolsep}{6pt}%
+  \renewcommand{\arraystretch}{1.25}\setlength{\extrarowheight}{2pt}%
+  \rowcolors{2}{white}{grisclaro}%
+}{\par}
+\newenvironment{nota}{\par\small\color{pizarra}}{\par}
+\newenvironment{defensa}{\par\color{marino}}{\par}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\fuente}[2]{%
+  \noindent\hangindent=1.85em\hangafter=1\makebox[1.85em][l]{[#1]}#2\par}
+
+\begin{document}
+
+
+% Objetivo científico y protocolo de comparación
+
+\folio{ACHIEVED ORBITAL 2026\qquad /\qquad AEGINS}
+
+\tituloprincipal{Respuesta al Experto 2}
+
+{\itshape FORGE-UG  \textbar{}  System Requirements Review  \textbar{}  28 de noviembre de 2026\par}
+
+El objetivo principal de FORGE-UG es medir cuánto cambia el error geométrico de una pieza al
+orientar la boquilla que deposita resina con curado UV en microgravedad. La referencia es una
+boquilla de orientación fija. El brazo de seis articulaciones rotativas (6R) permite variar el
+ángulo de deposición y el giro sobre el eje de la boquilla. El diseño prevé realizar el
+experimento dentro de una cámara en una estación tripulada.~\mbox{[1--3]}
+
+\apartado{Por qué hace falta la microgravedad}
+
+Una vez extruido, el cordón de resina puede deformarse por su propio peso antes de adquirir
+rigidez con el curado UV. En microgravedad disminuye esa carga, mientras siguen actuando la
+tensión superficial, la viscosidad y las perturbaciones del equipo. El control a 1 g permite medir
+cuánto cambia la deposición al reducir la gravedad y si cambia también la ventaja de orientar la
+boquilla. DREPP comparó cordones de GE680 a 1 g y durante vuelos parabólicos. Sus resultados
+apoyan ensayar ese efecto para nuestra geometría.~\mbox{[4]}
+
+El SRR recoge un ejemplo de 1~600 s solo para depositar la probeta completa. El tiempo del diseño
+6R se determinará con la trayectoria y el proceso definitivos. DREPP dispuso de unos 22 s de
+microgravedad por parábola. Por eso, la campaña parabólica serviría para estudiar segmentos
+cortos. Una plataforma con microgravedad sostenida permitiría evaluar la secuencia completa si el
+tiempo se confirma en banco.~\mbox{[3, 4]}
+
+\apartado{Cómo se medirá el efecto}
+
+\begin{registro}
+\begin{tabularx}{\linewidth}{L{0.27\linewidth}Y}
+\rowcolor{marino}
+\encabezado{Comparación} &
+   \encabezado{Medición} \\
+\textbf{1 g y microgravedad} &
+   Repetir ambos modos de orientación en cada ambiente. Usar el mismo mecanismo 6R y la misma trayectoria accesible. Registrar la aceleración local. \\
+\textbf{Boquilla fija y variable} &
+   Mantener lote, caudal, velocidad, historia de exposición UV y método de medición. Registrar desvíos de estas condiciones. \\
+\textbf{Trayectorias de acceso difícil} &
+   Evaluar por separado visibilidad, alcance y material de soporte. Aplicar la comparación de error geométrico a trayectos accesibles para ambos modos. \\
+\end{tabularx}
+\end{registro}
+
+\begin{nota}
+El error geométrico se medirá como la raíz del promedio de los cuadrados (RMS) de las distancias
+normales al CAD, en mm, tras registrar la pieza con referencias externas. Medir por probeta y
+reportar incertidumbre y cobertura. Usar cordones cortos e inclinados para el piloto y avanzar a
+la bipirámide cuadrada de doce aristas de 50 mm y ocho caras cerradas. Registrar continuidad,
+soportes y tiempo como métricas secundarias. El piloto fijará el umbral de mejora y el número de
+réplicas.~\mbox{[2--4]}
+\end{nota}
+
+\newpage
+
+% Desglose y alternativas de movimiento
+
+\folio{FORGE-UG\qquad /\qquad RESPUESTA AL EXPERTO 2}
+
+\titulopagina{Presupuesto y alternativas}
+
+El SRR estima USD 157~086,91 para hardware y consumibles iniciales del diseño 6R, con base de
+precios del 15 de octubre de 2026. De ese subtotal, USD 41~961,91 se apoyan en precios publicados,
+referencias o conversiones. Los USD 115~125,00 restantes (73,3 \%) son provisiones
+internas.~\mbox{[5]}
+
+\begin{registro}
+\begin{tabularx}{\linewidth}{L{0.26\linewidth}YR{0.18\linewidth}}
+\rowcolor{marino}
+\encabezado{Partida} &
+   \encabezado{Alcance y códigos del SRR} &
+   \encabezado{Subtotal (USD)} \\
+\textbf{M1 Movimiento} &
+   Brazo y articulaciones (B01--B05, B31--B32) &
+   25~599,14 \\
+\textbf{M2 Extrusión} &
+   Resina, dosificador, línea y sensores (B06--10) &
+   10~025,00 \\
+\textbf{M3 UV y gestión térmica} &
+   LED, óptica, control UV y sensores (B11--14, B33) &
+   1~452,37 \\
+\textbf{M4 Cámara y contención} &
+   Recinto, bloqueo, sopladores y filtros (B15--22) &
+   5~256,34 \\
+\textbf{M5 Control y metrología} &
+   Cómputo, cámaras, potencia, nodos y óptica (B23--30, B35) &
+   110~754,06 \\
+\textbf{Integración transversal} &
+   Interbloqueos, PCB, sellos, cableado y repuestos (B34, B36--37) &
+   4~000,00 \\
+\rowcolor{azulclaro}
+\textbf{Total} &
+   \textbf{Hardware y consumibles iniciales} &
+   \textbf{157~086,91} \\
+\end{tabularx}
+\end{registro}
+
+\begin{nota}
+El subtotal excluye personal, licencias, impuestos, transporte, calificación, lanzamiento y
+servicios de alojamiento y operación. Dos cámaras CASPEX, el kit RTG4 y la plataforma GR740
+concentran USD 91~054,06 (58,0 \% del subtotal). La hoja de M3 identifica dimensiones,
+compatibilidad y datos térmicos pendientes que pueden afectar las partidas de
+integración.~\mbox{[5, 6]}
+\end{nota}
+
+\apartado{Comparación del coste de movimiento}
+
+\begin{registro}
+\begin{tabularx}{\linewidth}{YR{0.15\linewidth}R{0.22\linewidth}R{0.18\linewidth}}
+\rowcolor{marino}
+\encabezado{Configuración} &
+   \encabezado{Movimiento (USD)} &
+   \encabezado{Subtotal por sustitución (USD)} &
+   \encabezado{Diferencia bruta (USD)} \\
+\textbf{Brazo 6R FORGE-UG} &
+   25~599,14 &
+   157~086,91 &
+   Base \\
+\textbf{Pórtico 3 ejes Shapeoko 5 Pro 2\texttimes{}2~\mbox{[7]}} &
+   3~300,00 &
+   134~787,77 &
+   22~299,14 \\
+\textbf{Pórtico 3 ejes AutoBlocks Kit A~\mbox{[8]}} &
+   7~703,00 &
+   139~190,77 &
+   17~896,14 \\
+\end{tabularx}
+\end{registro}
+
+\begin{nota}
+El cálculo mantiene USD 131~487,77 de las demás partidas y sustituye solo M1 por el precio de
+catálogo consultado el 28 de noviembre de 2026. Son referencias de movimiento para un banco
+terrestre. La diferencia bruta es el margen disponible para adaptaciones antes de igualar el
+subtotal 6R. Falta cotizar soportes, montaje, interfaces y control adicional, verificar carga y
+envolvente y recalcular la cámara. El coste de cada sistema completo sigue por
+determinar.~\mbox{[5, 7, 8]}
+\end{nota}
+
+\newpage
+
+% Criterio de decisión, guion oral y referencias
+
+\folio{FORGE-UG\qquad /\qquad RESPUESTA AL EXPERTO 2}
+
+\titulopagina{Decisión de diseño y defensa}
+
+Mantener 6R como arquitectura de referencia permite comprobar si la orientación continua abre
+trayectorias no coplanares o permite mantener el ángulo de la boquilla y la distancia de trabajo
+del sistema UV al recorrer caras inclinadas. El pórtico de tres ejes es el comparador para
+trayectorias con orientación fija y una opción de menor coste para el banco. La justificación para
+invertir en 6R será una mejora geométrica que supere el umbral del piloto y la incertidumbre de
+medición, o acceso a una trayectoria indispensable para la probeta. Para ese segundo caso, se
+evaluará si el pórtico logra la misma trayectoria reorientando la pieza entre pasos.~\mbox{[2, 3,
+5, 7, 8]}
+
+El primer gasto propuesto corresponde al demostrador terrestre, que debe verificar dosificación,
+curado, metrología y compatibilidad con el recinto. El equipo ya tiene candidatos comerciales para
+control y visión de banco. La compra de plataformas especializadas y cámaras espaciales se
+decidirá con los requisitos de datos e interfaces del anfitrión. Para decidir el siguiente gasto
+se compararán, en tareas equivalentes, coste, tiempo, consumo y proporción de probetas aceptadas.
+El coste por probeta aceptada se estimará con las cotizaciones, el coste de operación y el
+rendimiento medido.~\mbox{[3, 5, 9]}
+
+\apartado{Texto para la defensa en inglés}
+
+\begin{defensa}
+``FORGE-UG asks whether changing nozzle orientation improves geometric accuracy when a UV-curable
+resin is deposited in microgravity. We will compare fixed and variable orientation at Earth
+gravity and in reduced gravity to measure how each factor affects the result. A lower-cost
+three-axis gantry is our benchmark for paths that a fixed nozzle can reach. The six-axis design
+must earn its added cost through a measurable quality improvement or through access to a required
+path. Our SRR estimates about 157,000 dollars for hardware and initial consumables, with about 73
+percent in internal allowances. We will validate the process on the ground before committing to
+specialized hardware.''
+\end{defensa}
+
+\apartado{Fuentes}
+
+{\small\setlength{\parskip}{0.28em}
+
+\fuente{1}{ACHIEVED Orbital 2026. Review 2 Evaluation Grid, AEGINS, 17 de octubre de 2026, p. 1.}
+\fuente{2}{\href{https://github.com/eidanYT/Aegins-Project/blob/main/system/mision.md}{AEGINS. Misión de referencia de FORGE UG (GitHub).}}
+\fuente{3}{\href{https://github.com/eidanYT/Aegins-Project/blob/main/reviews/SRR/report_referencia.md}{AEGINS. Informe SRR, revisión 5, \S{}\S{} 3, 5 y 8 (GitHub).}}
+\fuente{4}{\href{https://doi.org/10.3389/frspt.2022.899242}{Kringer et al. (2022). DREPP, \S{}\S{} 2.1, 2.3 y 3.2--3.3. doi:10.3389/frspt.2022.899242.}}
+\fuente{5}{\href{https://github.com/eidanYT/Aegins-Project/blob/main/system/presupuestos.md}{AEGINS. Presupuestos de referencia del brazo 6R, partidas B01 a B37 (GitHub).}}
+\fuente{6}{\href{https://docs.google.com/spreadsheets/d/1VzKU48dj6GAzaDdSr3DpgLRLD2xP4Nt7/edit}{AEGINS. FORGE-UG M3, Componentes, Compatibilidad, Balance térmico y Pendientes (Drive).}}
+\fuente{7}{\href{https://www.sparkfun.com/shapeoko-5-pro-2x2.html}{SparkFun. Shapeoko 5 Pro (2\texttimes{}2), SKU TOL-25927, precio de catálogo.}}
+\fuente{8}{\href{https://www.autoblocks.co/product/precision-gantry-kits/}{AutoBlocks. Precision Gantry Kits, Kit A, precio de catálogo.}}
+\fuente{9}{\href{https://github.com/eidanYT/Aegins-Project/blob/main/modules/control_metrologia_Eidan/candidatos_prototipo.md}{AEGINS. Candidatos M5 para demostrador terrestre (GitHub).}}
+
+}
+
+\end{document}
