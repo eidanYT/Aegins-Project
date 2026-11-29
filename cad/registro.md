@@ -4,6 +4,8 @@ Herramienta elegida: SolidWorks. Nicolas y Gabriel preparan el CAD preliminar co
 
 Meta: una fuente paramétrica controlada para brazo, muñeca, cabezal, tubos, cámara, montaje y retención de lanzamiento. No se ha creado CAD de fabricación en esta actualización de objetivos.
 
+La Revisión 06 incorpora un ensamble nativo de prueba con cinco piezas externas resueltas, siete componentes virtuales y 64 claves, guardado en la postura inicial P01. Se resolvieron 463 poses de una arista y una cara en SOLIDWORKS. La boquilla y el apoyo son provisionales. El estudio de movimiento completo y la definición de componentes para fabricación quedan pendientes. [Configuración, resultados y capturas R06](../evidence/avance_cad_r06.md).
+
 | Conjunto | Datos exigidos | Módulos que aceptan | Estado |
 |---|---|---|---|
 | Brazo 6R y muñeca | Piezas, ejes, ceros, offsets, límites, tolerancias, ajustes, masa/CG/inercia | M1 con M2/M3/M4/M5 | Pendiente |

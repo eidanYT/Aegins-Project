@@ -6,6 +6,16 @@
 
 Fabricación aditiva robótica en microgravedad con brazo articulado de seis ejes, extrusión de GE680 y curado UV dentro de una cámara para estación tripulada. La probeta de referencia es una bipirámide cuadrada de doce aristas de 0,05 m y ocho caras cerradas.
 
+## Revisiones de la competencia
+
+| Revisión | Fecha | Estado |
+| --- | --- | --- |
+| 1 · MDR | 5 de septiembre de 2026 | Realizada. [Observaciones de la revisión](reviews/SRR/respuesta_expertos.md). |
+| 2 · SRR | 17 de octubre de 2026 | Realizada. [Base documental](reviews/SRR/README.md) y [respuestas a expertos](reviews/SRR/entregables_2026-11-28/README.md). |
+| 3 · PDR | 5 de diciembre de 2026 | Programada. [Contenido del paquete](reviews/SRR/preparacion_PDR.md) y [avance CAD del brazo](evidence/avance_cad_r06.md). |
+
+[Historial y entregables de las tres revisiones](reviews/SRR/revisiones_competencia.md).
+
 ## Dos trabajos fundamentales
 
 1. **PDR:** diseño preliminar integrado con requisitos, arquitectura, CAD preliminar, selección, presupuestos, riesgos y plan de verificación. Entrega 28 de noviembre de 2026; revisión 5 de diciembre.
