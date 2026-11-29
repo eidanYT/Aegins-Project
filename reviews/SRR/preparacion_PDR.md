@@ -13,4 +13,10 @@ Entrega 28 de noviembre de 2026; revisión 5 de diciembre de 2026. El año está
 | Caso de negocio y respuesta a jurado | Necesidad, comparación, valor, coste de ciclo de vida y evidencia de avance | [Base SRR](../SRR/report_referencia.md) |
 | Defensa y trazabilidad | Documentos congelados, fuentes y versiones identificadas; demostración coherente | [Objetivos y puertas](../../system/objetivos_pdr_y_desarrollo.md) |
 
+## Evidencia disponible para preparar la defensa
+
+- [Entregables del 28 de noviembre](entregables_2026-11-28/README.md). Inventario, adaptaciones y balance térmico preliminar M3 v3, más las dos respuestas preparadas a las observaciones del SRR.
+- [Ensayo CAD R06](../../evidence/avance_cad_r06.md). Una arista y seis pasadas sobre la primera cara, con lecturas y capturas en SOLIDWORKS. El estudio completo en Motion Study queda pendiente.
+- [Historial de revisiones](revisiones_competencia.md). Fechas, estado y evidencias de MDR, SRR y PDR.
+
 No aplicar automáticamente las condiciones de exposición o límite de páginas del SRR al PDR. Registrar las observaciones reales recibidas en SRR; no inventar feedback de esa revisión. La final del 19 de diciembre y el trabajo avanzado siguen los [objetivos comunes](../../system/objetivos_pdr_y_desarrollo.md).

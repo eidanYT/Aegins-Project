@@ -1,0 +1,124 @@
+{
+  "r05_huellas_iguales": {
+    "CAD/Adaptador_lateral_E2_R05.SLDPRT": true,
+    "CAD/Apoyo_probeta_R03_R05.SLDPRT": true,
+    "CAD/Bipiramide_50_E2_R05.SLDPRT": true,
+    "CAD/Cabezal_5_1C_envolvente_E2_R05.SLDPRT": true,
+    "CAD/FORGE_UG_Revision05.SLDASM": true,
+    "CAD/Pedestal_43_E2_R05.SLDPRT": true,
+    "Evidencia/Recorrido.json": true
+  },
+  "captura": {
+    "n": 463,
+    "max_q_deg": 6.394884621840902e-14,
+    "max_eje_deg": 1.2074182697257333e-06,
+    "max_tcp_mm": 2.5707932751654416,
+    "max_tcp_deposito_mm": 0.016862878619546405,
+    "max_tcp_traslados_mm": 2.5707932751654416,
+    "distancia_vertical_min_mm": 2.000041934492913,
+    "distancia_vertical_max_mm": 10.517562936348156
+  },
+  "R05_poses": {
+    "n": 127,
+    "max_q_deg": 6.394884621840902e-14,
+    "max_eje_deg": 0.0,
+    "max_tcp_mm": 2.570954152850995,
+    "max_tcp_deposito_mm": 0.01689985647770051,
+    "max_tcp_traslados_mm": 2.570954152850995,
+    "distancia_vertical_min_mm": 1.9999999999893703,
+    "distancia_vertical_max_mm": 10.517607216863041,
+    "muestras_con_interferencias": 0
+  },
+  "pilotos": {
+    "Motion-distancia": {
+      "verificado": false,
+      "calculado": null,
+      "error": "La variante completa quedó bloqueada al abrir por memoria."
+    },
+    "Motion-p2-completo-rad-0": {
+      "verificado": false,
+      "calculado": null,
+      "error": "La variante completa quedó bloqueada al abrir por memoria."
+    },
+    "Motion-p2-rad-0": {
+      "verificado": false,
+      "calculado": true,
+      "error": null,
+      "muestras": {
+        "n": 12,
+        "max_delta_t_s": 0.0,
+        "max_diferencia_q_total_vs_transform_deg": 0.0,
+        "max_diferencia_tcp_total_vs_transform_mm": 0.0,
+        "primer_q6_deg": 12.453700594268772,
+        "ultimo_q6_deg": 13.453700594268744,
+        "max_error_q_deg": 0.6250000000000409,
+        "max_error_tcp_mm": 0
+      },
+      "muestras_reabierto": {
+        "n": 12,
+        "max_delta_t_s": 0.0,
+        "max_diferencia_q_total_vs_transform_deg": 0.0,
+        "max_diferencia_tcp_total_vs_transform_mm": 0.0,
+        "primer_q6_deg": 12.45370059426874,
+        "ultimo_q6_deg": 13.453700594268744,
+        "max_error_q_deg": 0.6250000000000409,
+        "max_error_tcp_mm": 0
+      }
+    },
+    "Motion-p2-rad-1": {
+      "verificado": false,
+      "calculado": true,
+      "error": null,
+      "muestras": {
+        "n": 12,
+        "max_delta_t_s": 0.0,
+        "max_diferencia_q_total_vs_transform_deg": 0.0,
+        "max_diferencia_tcp_total_vs_transform_mm": 0.0,
+        "primer_q6_deg": 12.453700594268733,
+        "ultimo_q6_deg": 13.453700594268739,
+        "max_error_q_deg": 0.7745535714285801,
+        "max_error_tcp_mm": 0
+      },
+      "muestras_reabierto": {
+        "n": 12,
+        "max_delta_t_s": 0.0,
+        "max_diferencia_q_total_vs_transform_deg": 0.0,
+        "max_diferencia_tcp_total_vs_transform_mm": 0.0,
+        "primer_q6_deg": 12.45370059426874,
+        "ultimo_q6_deg": 13.453700594268739,
+        "max_error_q_deg": 0.7745535714285783,
+        "max_error_tcp_mm": 0
+      }
+    },
+    "Motion-p2-rad-2": {
+      "verificado": false,
+      "calculado": true,
+      "error": null,
+      "muestras": {
+        "n": 12,
+        "max_delta_t_s": 0.0,
+        "max_diferencia_q_total_vs_transform_deg": 0.0,
+        "max_diferencia_tcp_total_vs_transform_mm": 0.0,
+        "primer_q6_deg": 12.453700594268772,
+        "ultimo_q6_deg": 13.453700594268744,
+        "max_error_q_deg": 0.6250000000000409,
+        "max_error_tcp_mm": 0
+      },
+      "muestras_reabierto": {
+        "n": 12,
+        "max_delta_t_s": 0.0,
+        "max_diferencia_q_total_vs_transform_deg": 0.0,
+        "max_diferencia_tcp_total_vs_transform_mm": 0.0,
+        "primer_q6_deg": 12.45370059426874,
+        "ultimo_q6_deg": 13.453700594268744,
+        "max_error_q_deg": 0.6250000000000409,
+        "max_error_tcp_mm": 0
+      }
+    },
+    "Motion-rad-0": {
+      "verificado": false,
+      "calculado": null,
+      "error": "La variante completa quedó bloqueada al abrir por memoria."
+    }
+  }
+}

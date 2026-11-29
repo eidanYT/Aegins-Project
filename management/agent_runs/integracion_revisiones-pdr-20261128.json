@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "profile": "integracion",
+  "objective": "Actualizar la trazabilidad de las tres revisiones de ACHIEVED Orbital, los entregables del 28 de noviembre y la evidencia CAD de una arista y una cara.",
+  "status": "listo_revision",
+  "completed": [
+    "Índice de MDR, SRR y PDR con fechas y alcance.",
+    "Incorporación y revisión documental de los tres PDF entregados.",
+    "Trazabilidad de R05 y R06 con lecturas numéricas y capturas de SOLIDWORKS."
+  ],
+  "pending": [
+    {
+      "item": "Completar y verificar Motion Study y transición a C2",
+      "owner": "M1 con M2/M5",
+      "due": "Siguiente bloque de ensayo CAD"
+    },
+    {
+      "item": "Confirmar dosis UV, envolvente del dosificador y el caso de carga a 1 g",
+      "owner": "M1, M2, M3 y M4",
+      "due": "Revisión técnica del PDR"
+    },
+    {
+      "item": "Acordar criterio de error, réplicas y alternativas del ensayo comparativo",
+      "owner": "M5 y sistemas",
+      "due": "Antes del piloto físico"
+    }
+  ],
+  "sources": [
+    "Entregables AEGINS del 28 de noviembre bajo reviews/SRR/entregables_2026-11-28.",
+    "Checkpoints locales R05 fee753d y R06 ef50153 y lecturas publicadas en evidence/r06.",
+    "Informe SRR rev. 5, gestión de hitos y PR #12."
+  ],
+  "next_action": "Revisar las cifras y límites con los módulos en este PR y actualizar la evidencia cuando termine R07.",
+  "reviewers": [
+    "M1 y M2 para envolvente y trayectoria.",
+    "M3 y M4 para dosis y presupuesto térmico.",
+    "M5 y sistemas para alcance de métricas y presupuesto."
+  ],
+  "estimates": [
+    {
+      "name": "Irradiancia UV modelada para cuatro LED en geometría R2",
+      "value": 0.114,
+      "unit": "W/cm²",
+      "source": "PDR M3 v3, pág. 13",
+      "status": "TBR"
+    },
+    {
+      "name": "Potencia del escenario S1",
+      "value": 156,
+      "unit": "W",
+      "source": "PDR M3 v3, págs. 11–12",
+      "status": "TBR"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim": "Se resolvieron y midieron 463 poses en SOLIDWORKS R06.",
+      "method": "D",
+      "scope": "Arista, cara C1 y traslados de la simulación CAD R06. Verifica geometría muestreada y lectura de articulaciones.",
+      "evidence": "evidence/r06/Captura-CAD.json"
+    }
+  ]
+}
