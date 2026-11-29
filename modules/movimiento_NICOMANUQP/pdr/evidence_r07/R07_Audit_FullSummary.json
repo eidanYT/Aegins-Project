@@ -1,0 +1,30 @@
+{
+  "phase1_motion_study": {
+    "sw_version": "34.4.1",
+    "configuration": "Predeterminado",
+    "target_study": "R07 - acotado-completo-rad-0",
+    "study_type_enum": 1,
+    "fps": 30,
+    "duration_s": 28.4666666667,
+    "calculate_ok": true,
+    "samples_exported": 67,
+    "max_solved_vs_csv_err_deg": {
+      "J1": 0.0,
+      "J2": 54.86242863857363,
+      "J3": 18.096743822288644,
+      "J4": 5.213412536114464e-15,
+      "J5": 5.2080191416291946e-11,
+      "J6": -3.574943461964993e-11
+    },
+    "max_j6_tilt_from_Z_deg": 47.606591043756325
+  },
+  "phase2_csv_mate_verification": {
+    "poses_checked": 10,
+    "total_interferences": 0,
+    "min_head_bipyramid_clearance_mm": 2,
+    "min_head_support_clearance_mm": 45.2004206467,
+    "min_adapter_bipyramid_clearance_mm": 150.3,
+    "min_head_pedestal_clearance_mm": 140.449848701,
+    "max_tcp_err_vs_r06_mm": 0.5505298141957414
+  }
+}

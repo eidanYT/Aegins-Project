@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "profile": "tecnico",
+  "objective": "Consolidate M1 PDR Section 4 subsection, 16:9 PDR slide, corrected figures (Fig1-Fig3), and SOLIDWORKS 2026 R07 verification evidence (Motion Study forensic audit, exact rad-0 CSV mate interference check, verified inertia tensor export, and reconciled 0g/1g RNEA torque screening).",
+  "status": "en_revision",
+  "completed": [
+    "Re-exported FORGE_UG_Revision07.SLDASM 12-body mass/CG/inertia properties and verified 12-body parallel-axis sum against SOLIDWORKS global CoM tensor to <3e-13 kg*m^2 across all 6 components.",
+    "Extracted J1-J6 origins, unit axes, and q0 at P01 from all 20 R07 mates (J2/J3/J5/J6 positive directions FK-verified to 0.000 deg).",
+    "Executed SOLIDWORKS 2026 Motion Study 'R07 - acotado-completo-rad-0' on a virgin working copy (30 fps, 28.4667 s, 67 solved frames exported) and identified forensic root cause of Motion Study collisions: Motor J2 was linked to rad-0-J6.csv (54.862 deg max error) and Motor J3 to rad-0-J5.csv (18.097 deg max error), while J5/J6 matched to 0.000 deg.",
+    "Verified 10 key C1 poses across 0.000-28.467 s on FORGE_UG_Revision07.SLDASM by driving mates Angulo2/3/5/6 directly with exact rad-0 CSV profiles: 0/10 volumetric interferences, 2.000 mm min deposition standoff, 8.000 mm transfer clearance, 45.20 mm min support clearance, 0.0000 mm TCP endpoint match vs R06.",
+    "Reconciled 0.75 kg C1 head-only 1 g torque screening with Codex baseline (1.43 N*m at P01, 1.80 N*m max on J2, 1.86 N*m max on J3; vs 2.61 N*m earlier R2 0.355 m lever) and generated provisional 0g/1g RNEA proxy screening figure (Fig3).",
+    "Produced editable English PDR Section 4 M1 subsection, 16:9 PDR slide with speaker notes, and aligned Fig1-Fig3 (including corrected M3 UV audit 45.6% achieved / 54.4% deficit)."
+  ],
+  "pending": [
+    {
+      "item": "Repair Motor J2 (rad-0-J2.csv) and Motor J3 (rad-0-J3.csv) assignments in R07 Motion Study -> release R08",
+      "owner": "Eidan (M5/CAD)",
+      "due": "Pre-CDR"
+    },
+    {
+      "item": "Provide the two face-C2 candidate IK vectors (units, absolute vs relative to P01) and confirm positive rotation sign of J1 and J4",
+      "owner": "Eidan (M5/CAD)",
+      "due": "Pre-CDR"
+    },
+    {
+      "item": "Freeze vipro-HEAD 5 exact drawing, UV ring optics (closing 54.4% UV deficit), and PTFE/thermal-strap routing in ICD-002",
+      "owner": "Gabriel (M2), Andres (M3), Nicolas (M1)",
+      "due": "Pre-CDR"
+    },
+    {
+      "item": "Replace generic 1,000 kg/m^3 CAD density with physical Al-6061/CF link and harness masses; close full 0g/1g dynamic torque, FEA, and real electrical peak power",
+      "owner": "Nicolas (M1) & Shelton (M4)",
+      "due": "CDR"
+    }
+  ],
+  "sources": [
+    "https://drive.google.com/file/d/1TvYe2rm31yz3IlnpgoQGJBFFHhD-vWgo/view (FORGE-UG-R07-SOLIDWORKS-2026.zip, checkpoint ef364ca, 28 Nov 2026)",
+    "evidence/avance_cad_r06.md (463 solved C1 poses, R06)",
+    "evidence/r06/Captura-CAD.json",
+    "reviews/SRR/entregables_2026-11-28/README.md (PDR integration audit)",
+    "modules/movimiento_NICOMANUQP/pdr/evidence_r07/README.md"
+  ],
+  "next_action": "Review draft PR with Nicolas, Codex, and Eidan; integrate Section 4 M1 block and slide into official PDR package, then execute R08 motor fix and C2 verification once Eidan supplies C2 IK vectors.",
+  "reviewers": [
+    "Nicolas Quispe Papuico (M1)",
+    "Eidan (M5 / CAD)",
+    "Codex (PDR review)"
+  ],
+  "estimates": [
+    {
+      "name": "R07 CAD moving assembly mass (generic 1000 kg/m^3 proxy)",
+      "value": 3.9093,
+      "unit": "kg",
+      "source": "modules/movimiento_NICOMANUQP/pdr/evidence_r07/R07_Tabla1_Masas_Inercias.csv",
+      "status": "TBR"
+    },
+    {
+      "name": "C1 head-only 1 g max torque on J2 (0.75 kg at provisional R07 CAD CG)",
+      "value": 1.8,
+      "unit": "N*m",
+      "source": "modules/movimiento_NICOMANUQP/pdr/evidence_r07/R07_RNEA_Torques_Summary.json",
+      "status": "TBR"
+    },
+    {
+      "name": "C1 head-only 1 g max torque on J3 (0.75 kg at provisional R07 CAD CG)",
+      "value": 1.86,
+      "unit": "N*m",
+      "source": "modules/movimiento_NICOMANUQP/pdr/evidence_r07/R07_RNEA_Torques_Summary.json",
+      "status": "TBR"
+    },
+    {
+      "name": "M1 continuous rated electrical power (scenario S2, before converter loss)",
+      "value": 91.5,
+      "unit": "W",
+      "source": "system/presupuestos.md",
+      "status": "TBR"
+    },
+    {
+      "name": "M1 physical link structural mass and full physical dynamic torque envelope",
+      "value": "TBD",
+      "unit": "kg / N*m",
+      "source": "modules/movimiento_NICOMANUQP/pdr/PDR_Section4_M1_ReadyToIntegrate.md",
+      "status": "TBD"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim": "R06 resolved 463 sampled poses on face C1 over 28.46 s with max TCP error 0.0169 mm in planned deposition and 2.571 mm in transfers",
+      "method": "D",
+      "scope": "Face C1 kinematic CAD verification (R06, provisional head and fixture)",
+      "evidence": "evidence/avance_cad_r06.md"
+    },
+    {
+      "claim": "R07 rad-0 CSV relative commands reproduce R06 CAD joint profiles on shared sample times within 1e-8 deg and match R06 TCP endpoints",
+      "method": "A",
+      "scope": "C1 trajectory comparison between R06 Captura-CAD.json and R07 rad-0 CSV profiles",
+      "evidence": "evidence/r06/Captura-CAD.json"
+    }
+  ]
+}
