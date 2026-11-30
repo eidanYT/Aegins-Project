@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "profile": "integracion",
+  "objective": "Incorporar la respuesta al Experto 2 del SRR de AEGINS en formato LaTeX y PDF para la entrega del PDR.",
+  "status": "listo_revision",
+  "completed": [
+    "Se incorporaron el fuente LaTeX y el PDF de tres páginas en reviews/SRR. Se compiló con pdfLaTeX y se cotejaron texto, tablas y ocho enlaces frente a la versión de entrega.",
+    "Se documentaron el objetivo, el control a 1 g, la comparación de orientación fija y variable, el desglose SRR y una sensibilidad de sustitución de M1."
+  ],
+  "pending": [
+    {
+      "item": "Revisar el protocolo, el umbral de error geométrico y la incertidumbre de medición.",
+      "owner": "Eidan, M5 y sistemas, con M1/M2/M3",
+      "due": "Por acordar"
+    },
+    {
+      "item": "Cotizar el montaje, el control y la adaptación de las alternativas cartesianas para la comparación de sistemas.",
+      "owner": "Nicolas (M1), Shelton (M4) y Eidan (sistemas)",
+      "due": "Por acordar"
+    }
+  ],
+  "sources": [
+    "ACHIEVED Orbital 2026, Review 2 Evaluation Grid, AEGINS, 17 de octubre de 2026, p. 1, Experto 2.",
+    "system/mision.md, system/requisitos.md, system/presupuestos.md y reviews/SRR/report_referencia.md (SRR revisión 5).",
+    "Kringer et al. (2022), DREPP, https://doi.org/10.3389/frspt.2022.899242.",
+    "FORGE-UG_M3_componentes_termico.xlsx, hojas Compatibilidad, Balance térmico y Pendientes.",
+    "Referencias de catálogo consultadas el 28 de noviembre de 2026: SparkFun TOL-25927 y AutoBlocks Precision Gantry Kit A."
+  ],
+  "next_action": "Revisar el protocolo y las hipótesis presupuestarias de la respuesta antes de integrar la documentación.",
+  "reviewers": [
+    "Eidan Ajahuana Quiroz, M5 y sistemas (propuesto).",
+    "Nicolas Quispe Papuico, M1 (propuesto).",
+    "Shelton Yauri Huamani, integración M4 (propuesto)."
+  ],
+  "estimates": [
+    {
+      "name": "Subtotal de hardware y consumibles iniciales 6R",
+      "value": 157086.91,
+      "unit": "USD",
+      "source": "system/presupuestos.md, partidas B01–B37, base del 15 de octubre de 2026.",
+      "status": "TBR"
+    },
+    {
+      "name": "Subtotal ilustrativo sustituyendo M1 por Shapeoko 5 Pro 2×2",
+      "value": 134787.77,
+      "unit": "USD",
+      "source": "system/presupuestos.md y https://www.sparkfun.com/shapeoko-5-pro-2x2.html; otras partidas constantes, adaptaciones sin cotizar.",
+      "status": "EJEMPLO"
+    },
+    {
+      "name": "Subtotal ilustrativo sustituyendo M1 por AutoBlocks Kit A",
+      "value": 139190.77,
+      "unit": "USD",
+      "source": "system/presupuestos.md y https://www.autoblocks.co/product/precision-gantry-kits/; otras partidas constantes, adaptaciones sin cotizar.",
+      "status": "EJEMPLO"
+    }
+  ],
+  "verified_claims": []
+}
